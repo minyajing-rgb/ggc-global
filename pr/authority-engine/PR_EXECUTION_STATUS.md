@@ -1,5 +1,17 @@
 # Joyce / GGC — PR Execution Status
 
+## 2026-11-29 HKT｜Release Gate 既有发件与正式路线校准
+
+- **ICE Barcelona P0**：原申请已收件，11/27 CFP截止已过，官网同时存在一般供应商赞助保证措辞及软件/数据/平台提供商限定赞助的具体条款；未获非赞助资格确认或入围。保持原题、只读等待、与伦敦并行，不重投、不买票、不承诺录制或出席。[官方规则](https://www.icegaming.com/apply-speak-ice)。
+- **高校产业合作**：核实既有11/28悉尼大学商学院外联SENT，针对企业金融、市场、商业分析、课程案例与实践导师等合作，尚无校方真人教学负责人答复、聘任或EOI回执。旧待发稿不再作为待发任务，实际发送版本与旧索引不同，审批及NDA范围须私下核对；不重复外发或公开具体客户/经营数据。设计学院仍独立审批。 [2027产业导师官方入口](https://www.sydney.edu.au/business/industry-and-community/industry-mentoring-programs.html)。
+- **Global Wellness Summit**：既有真人协调员明确非赞助的讲者推荐途径，正式表单尚待开放及发送，讲者参与、费用、录制等条件未定；不是确认节目，原非临床主题仍待审批。[官方会期](https://www.globalwellnesssummit.com/2027-global-wellness-summit/) 2027/10/31–11/3伦敦。列入产品跨界线，不计头部游戏讲席或协会S1/S2/S3。
+- **WMF**：既有发件反映银行追查启动，银行说七个工作日内回复或另通知；商户被请求保留席位至12/8，未核到同意该日期或原款结算。严禁重复付款。演讲评审独立。
+- **Develop:Brighton**：[主站](https://www.developconference.com/get-involved/call-for-speakers)仍写2027年1月开放；[侧页](https://www.developconference.com/get-involved/call-for-speakers-sarah/)列2/10英国午夜截止、45分钟lecture/roundtable、无Panel，既有个别提前邀请不是公开窗口。电话与录制问题不重复问，不提交。IEEE CoG官方计划开放日期已过但仍未见可核实际投稿入口，不标为开放。
+
+四条既有PIA状态更新；130 PR/74 PIA稳定ID及既有非加总交叉映射不变。本轮为定向证据纠偏，未推进全面轮转游标，仍保留61/61。实际新SENT、提交、付款、录用、刊发、S1/S2/S3均0。未新增或修改其他任务。严格遵守最新逐版本审批及只读征集监测。
+
+---
+
 ## 2026-11-27 HKT｜只读回执纠偏：ICE/Crossfire 已收件、4YFN 一题未入选、既有节目窗口更新
 
 - **ICE Barcelona 2027**：27 Nov凌晨收到既有正式申请收件邮件（在垃圾邮件中），滚动评审，仅通知入围者；没有复述题目、提交编号、具体授权或正式讲席。原会议排期记载单讲已投；本轮不提交。 [官方CFP](https://www.icegaming.com/apply-speak-ice) 仍有供应商仅经赞助登台的特定限制，收件不等于获豁免，11/27截止时刻/时区未载明，不重投不买舞台。若入选再核[讲者权益与签证函](https://www.icegaming.com/speaker-portal)、实际讲席及独立录制条款。1/18–20与伦敦重叠。垃圾邮件内链接不用于付款或登录。
