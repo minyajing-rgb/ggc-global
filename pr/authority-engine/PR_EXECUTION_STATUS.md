@@ -697,3 +697,10 @@ These are research priorities, not send-ready endorsements. Separate editorial t
 - [90-Day News Hooks](NEWS_HOOKS_90D.md)
 - [Media Kit](MEDIA_KIT.md)
 - [Speaker Kit](SPEAKER_KIT.md)
+
+
+## 2026-11-30 | Professional-first PR and university review
+- Targeted official-route and original email review; no new outbound, submissions, fees, acceptance, publication or S1/S2/S3. Five tailored university drafts (Imperial, Oxford, Cambridge, CUHK and Berkeley) prepared in existing internal approval workflow; prior HKU professional outreach reconciled as historical sent, not new contact success. No appointment implied.
+- LTE Hong Kong: official CFP Dec 20 23:59 HKT, form displays Dec 31; use earlier date. Form explicitly grants online materials reuse plus photography/audio/video editing and dissemination; no opt-out verified. Retain professional education/industry learning topic, no submission pending specific authorization. Official: https://ltexpo.org/en/call-for-papers
+- Shanghai Tech Week: Chinese proposal route available; deadline unspecified, submission accepts terms and privacy; actual session language, recording and editorial/fee conditions pending. Professional game analytics/monetisation topic, no submission. Official: https://www.techweeksh.com/call-for-speakers/
+- Existing 4YFN two speaker topics pending at morning check; no duplicate. GDC automatic reply not human interest; existing IGI revision inquiry not accepted revision. No claim of full-row revalidation. Existing 130 PR / 74 PIA inventories and stable IDs unchanged; all suppression, NDA and per-version approval gates retained.
