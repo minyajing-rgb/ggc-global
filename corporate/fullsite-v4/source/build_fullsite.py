@@ -241,6 +241,8 @@ def about():
     body+=rest.replace(b.close(),'')
     timeline='<div class="process-row">'+''.join('<article class="process-step"><strong>'+i+'</strong><h3>'+x(z,e)+'</h3><p>'+x(c,d)+'</p></article>' for i,z,e,c,d in [('01','产品实战','Product practice','全球游戏、数据与商业化。','Global games, data and commercialization.'),('02','公司经营','Company operations','研发、发行、团队与组织。','Development, publishing and organizations.'),('03','方法沉淀','Codify methods','研究、著作、框架与SOP。','Research, books, frameworks and SOPs.'),('04','智能与共建','Intelligence & co-build','AI系统、联合项目与产品实践。','AI systems, joint projects and product practice.')])+'</div>'
     body+=section('PAST / PRESENT / NEXT',x('从经历到体系，从体系到更多可能。','From experience to systems. From systems to possibility.'),timeline,kind='alt')
+    body+=section('GLOBAL RECOGNITION / WICX 2026',x('国际专业评选：三项决赛入围。','International professional recognition: three finalist categories.'),'<div class="grid g3">'+b.card(x('客户洞察与数据智能','Customer Insight and Intelligence'),x('玩家洞察、行为分析与实验验证。','Player insight, behavioural analytics and experimentation.'),'01')+b.card(x('体验设计','Experience Design'),x('玩家体验与商业化决策。','Player experience and monetization decisions.'),'02')+b.card(x('负责任的AI','Responsible AI'),x('人工审批、证据治理与可追溯决策。','Human approval, evidence governance and traceable decisions.'),'03')+'</div><p>'+x('全球600+份提名；Joyce Mi获得三项入围认可证书，非金银铜奖。','From 600+ worldwide nominations, Joyce Mi received three finalist recognition certificates, not medals.')+'</p>'+btn(x('查看官方入围名单','Official finalist list'),'https://womenincx.community/awards-finalists-2026','06'))
+
     return body+b.close()
 
 
