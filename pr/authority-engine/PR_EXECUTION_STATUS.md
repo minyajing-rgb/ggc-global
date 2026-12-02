@@ -710,3 +710,9 @@ These are research priorities, not send-ready endorsements. Separate editorial t
 - One specific MWC Barcelona speaker proposal received a not-shortlisted decision; not a 4YFN decision or evidence of outcomes for other proposals. Closed only the affected submission; no appeal/resubmission. Existing PR and PIA IDs retained.
 - Five institution-specific professional teaching/mentoring inquiry drafts prepared in existing private approval workflow (MIT Sloan, Cornell, Penn, Yale, Melbourne). Not outreach, acceptance or appointment. Full project-host costs and formal agreements not accepted. A separate existing professional-school sent record reconciled privately, not new outreach.
 - No new agent-sent messages, applications, fees, meetings, publications or S1/S2/S3. Targeted review only; no claim of comprehensive row-by-row revalidation. NDA, release gate, STOP/HOLD and per-version approvals remain.
+
+
+## 2026-12-02 | Existing award outcome and programme review
+- WiCX: three previously confirmed finalist categories ended without a winner award; organizer provided three finalist certificates and individual evaluation. Industry Impact remains separate nomination without finalist confirmation. No duplicate nomination or contact, no winner-only media benefit. Public list: https://womenincx.community/awards-winners-2026 .
+- Nordic Game NG27 AI Track: named curator confirms exact proposal and active programme review, not selection. Game Access: both alternative angles incorporated into one existing application and sent to advisory board; no new application or acceptance. Recording/publication restrictions unchanged.
+- WMF: organiser confirmed allocation hold through 8 Dec and no matching payment in its systems or incoming bank records. Await issuer reconciliation; no repeat payment. No new agent outreach, submission, fee, appointment or publication.
