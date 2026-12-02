@@ -1,5 +1,11 @@
 # GGC — Media Route and Format Feedback
 
+## 2026-12-02 | Existing award outcome and programme review
+- WiCX: three previously confirmed finalist categories ended without a winner award; organizer provided three finalist certificates and individual evaluation. Industry Impact remains separate nomination without finalist confirmation. No duplicate nomination or contact, no winner-only media benefit. Public list: https://womenincx.community/awards-winners-2026 .
+- Nordic Game NG27 AI Track: named curator confirms exact proposal and active programme review, not selection. Game Access: both alternative angles incorporated into one existing application and sent to advisory board; no new application or acceptance. Recording/publication restrictions unchanged.
+- WMF: organiser confirmed allocation hold through 8 Dec and no matching payment in its systems or incoming bank records. Await issuer reconciliation; no repeat payment. No new agent outreach, submission, fee, appointment or publication.
+
+
 ## 27 November 2026 — existing receipts and individual programme outcome, no new outreach
 
 - [ICE](https://www.icegaming.com/apply-speak-ice): original application receipt verified 27 Nov HKT; rolling review, no shortlist, no title/ID echoed, no exemption from provider-specific sponsorship-only clause. [Speaker manual](https://www.icegaming.com/speaker-portal) covers badge and invitation request for confirmed speakers; no ticket, recording, attendance or sponsorship commitment. Deadline today, no repeat submission.
