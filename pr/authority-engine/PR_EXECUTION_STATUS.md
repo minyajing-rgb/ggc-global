@@ -718,3 +718,10 @@ These are research priorities, not send-ready endorsements. Separate editorial t
 - WMF: organiser confirmed allocation hold through 8 Dec and no matching payment in its systems or incoming bank records. Await issuer reconciliation; no repeat payment. No new agent outreach, submission, fee, appointment or publication.
 
 - Five institution-specific internal review packets prepared in existing private university workflow. No outreach, no new appointment. Full 130/74 inventory structure checked (27/21 columns respectively; no malformed rows); targeted evidence reconciliation, not comprehensive row-by-row live validation.
+
+
+## 2026-12-03 | Professional-first programme and university updates
+- Five institution-specific internal university review packets prepared in the existing approval workflow; no new outbound, submitted application or appointment. One official industry mentoring intake verified open until 7 Feb 2027, eligibility and participation subject to formal approval.
+- Existing chapter revision received positive editor feedback; no full-chapter acceptance or publication. Existing 4YFN individual decisions remain unverified for two topics; generic programme process update not evidence of a specific decision. No repeat submission or follow-up.
+- Shanghai Global Data Week speaker form requires acceptance of terms and privacy. Published general terms section 7.5 reserves photography, recording, streaming and future promotional media use including voice/image; territorial scope and speaker-specific opt-out unconfirmed. No submission. https://www.techweeksh.com/terms/ . LTE earlier official deadline and recording/publication hold remain.
+- 130 PR / 74 PIA stable inventories retained; targeted reconciliation, not full live validation. No new agent-sent mail, submission, payment, formal speaker selection, publication or S1/S2/S3. Owner STOP/HOLD, per-version approvals, privacy and NDA unchanged.
