@@ -1,5 +1,13 @@
 # Joyce / GGC — PR Execution Status
 
+## 2026-12-04 HKT｜Existing relationship outcomes and qualified preparation
+- PolyU Design: named WIE coordinator reports current scope declined after discussion with Interaction Design and Media Design; hold this route, no alternate-contact bypass. Prior routing was not appointment or collaboration.
+- 4YFN: coordinator will check early activation possibility for existing complimentary attendee pass; no new pass, visa letter or speaker selection. ICE visa-support enquiry already sent, no confirmed reply in targeted scan. GamesBeat Crossfire has previous submission, no deadline resubmission.
+- World Wellness Weekend: named coordinator clarified freelance venue/partner requirement; online-only not Champion/Hero eligible. No venue, appointment, public event or registration; low-priority crossover.
+- Five complete internal university packets U33–U37 prepared in existing approval register. Core university table: 14 historical SENT, 35 review, 57 research (106 total); no appointments. Two confirmed open/rolling pathways and other candidate routes are not accepted appointments. No new external action or fees. This was a targeted status check; not whole-graph outreach reconciliation. Existing 130 PR/74 PIA IDs retained, no new CRM or task.
+
+---
+
 ## 2026-11-29 HKT｜Release Gate 既有发件与正式路线校准
 
 - **ICE Barcelona P0**：原申请已收件，11/27 CFP截止已过，官网同时存在一般供应商赞助保证措辞及软件/数据/平台提供商限定赞助的具体条款；未获非赞助资格确认或入围。保持原题、只读等待、与伦敦并行，不重投、不买票、不承诺录制或出席。[官方规则](https://www.icegaming.com/apply-speak-ice)。
