@@ -185,15 +185,15 @@ CSS+=KPI_CSS
 # Owner-confirmed 5 December 2026. Keep these cases anonymous and separately scoped.
 SELECTED_CASES = [
     ('sims', ('Sims · 全球产品组合', 'Sims · Global portfolio'),
-     ('稳定月收入 US$20–40M', 'Stable monthly revenue US$20–40M'),
+     ('稳定月收入2,000万–4,000万美元', 'Stable monthly revenue US$20–40M'),
      ('匿名 Sims／模拟经营产品组合，全球业务月度口径。', 'An anonymized Sims / simulation portfolio, measured monthly across global markets.'),
      ('统筹产品、收入与经济模型、商业化及长线经营；建立跨产品的组织分工、里程碑和经营体系。', 'Led product, revenue and economy models, monetization and long-term operations; established responsibilities, milestones and operating systems across products.')),
     ('arcade', ('Arcade · 全球产品经营', 'Arcade · Global product operations'),
-     ('月收入 US$3–5M', 'Monthly revenue US$3–5M'),
+     ('月收入300万–500万美元', 'Monthly revenue US$3–5M'),
      ('匿名 Arcade 游戏，单项目月度收入。', 'An anonymized Arcade game, with monthly revenue reported at the individual-project level.'),
      ('把玩法、DAU／收入模型、商业化和运营平台连接起来，搭建支持放量与持续经营的组织、版本里程碑和运营规范。', 'Connected gameplay, DAU/revenue models, monetization and the operating platform; built the organization, release milestones and practices for scale and sustained operations.')),
     ('web3', ('Web3 · 整体经营重整', 'Web3 · Business turnaround'),
-     ('1个月达到月收入 USDT20M', 'Monthly revenue of USDT20M within one month'),
+     ('1个月达到月收入2,000万USDT', 'Monthly revenue of USDT20M within one month'),
      ('匿名 Web3 游戏／平台项目，经营重整阶段。', 'An anonymized Web3 game/platform project during an operating turnaround.'),
      ('整体重构产品与收入模型、技术交付和组织结构；明确决策权、负责人及里程碑，重建商业化与经营系统。', 'Rebuilt the product and revenue model, technical delivery and organization; clarified decision rights, owners and milestones, and restored the commercial operating system.')),
 ]
@@ -207,7 +207,7 @@ def selected_cases(loc=None):
     body='<span id="case-library" style="display:block;scroll-margin-top:100px"></span><div class="proof-three">'+''.join(cards)+'</div>'
     body+='<p class="proof-note">'+text(('选自Joyce历史经营项目，案例已匿名处理；收入按各项目原币种与月度范围分别列示。','Selected historical operating projects led by Joyce. Cases are anonymized; revenue is reported separately in each project’s original currency and monthly scope.'),loc)+'</p>'
     body+='<p class="proof-next"><a href="https://www.linkedin.com/in/minyajing/">LinkedIn ↗</a> · <a href="#joyce-method">Joyce Method</a> · <a href="https://ebooks.cmpbook.com/detail?id=26372">'+text(('出版著作 ↗','Published book ↗'),loc)+'</a></p>'
-    return section('selected-cases','SELECTED OPERATING CASES',('全球头部产品的商业规模，来自完整的经营体系。','Commercial scale, built on complete operating systems.'),('15年以上跨品类经营：把产品、商业化、技术交付与组织架构连接起来。以下是三个代表项目。','15+ years across categories, connecting product, commercialization, technical delivery and organizational design. Three representative projects follow.'),body,loc)
+    return section('selected-cases','SELECTED OPERATING CASES',('全球头部产品的商业规模，来自完整的经营体系。','Global flagship scale, built on complete operating systems.'),('15年以上跨品类经营：把产品、商业化、技术交付与组织架构连接起来。以下是三个代表项目。','15+ years across categories, connecting product, commercialization, technical delivery and organizational design. Three representative projects follow.'),body,loc)
 
 def refresh_biz_cases(root):
     """Update the approved live HTML in place; preserve every unrelated section."""
