@@ -2,7 +2,7 @@
 from html import escape as e
 from pathlib import Path
 import re,shutil
-VERSION='2026-11-05-bp-kpi-v2'
+VERSION='2026-12-05-selected-cases-v9'
 # Each pair is Chinese / English. No client identities or private operating data.
 CASES=[
 ('zynga-social','ZYNGA · SOCIAL / SIMS','2010–2012',
@@ -21,14 +21,7 @@ CASES=[
  ('把玩法、Spec、DAU与收入模型、用户研究、实验和发布流程连成一套跨组工作方式。','Connected gameplay, specifications, DAU/revenue models, player research, experiments and release processes across teams.'),
  ('历史主责履历记录了这些产品的上线与商业化经营，并沉淀可跨产品复用的数据和工作规范。','The career record documents product launches and commercial ownership, with data and operating practices reused across titles.'),
  ('Arcade先验证核心动作与回访理由，再评估内容供给和长期用户价值。','For Arcade, validate the core action and return reason before assessing content supply and long-term player value.')),
-('huogu-wuxia','HUOGU · 0 → 1','2012–2013',
- ('《武侠Q传》：从立项到商业化','Wuxia Q Zhuan: from greenlight to commercialization'),
- ('把产品规划、经济模型和发行里程碑放进同一张图。','Put product planning, economics and launch milestones into one operating plan.'),
- ('火谷网络产品总监；负责产品规划、DAU / Revenue Model、定价、上线及跨职能推进。','Product Director at Huogu, responsible for planning, DAU/revenue models, pricing, launch and cross-functional execution.'),
- ('新品需要同时建立玩法与经济假设、数据验证和团队交付机制。','A new title needed gameplay and economic hypotheses, evidence and a delivery organization together.'),
- ('把商业化、数值、数据实验、招聘与KR、渠道及上线计划前置，按里程碑推进产品。','Brought monetization, economy, experiments, hiring, key results, channels and release planning into the development milestones.'),
- ('本人原始职业资料记载：历史海内外月流水约人民币6,000万元，峰值过1亿元。流水为项目规模，非净利润或个人收入。','First-party career record: historical monthly gross bookings of approximately CNY60m across markets, with a peak above CNY100m. These are project gross bookings.'),
- ('0→1交付同时包含产品、经济与证据；把上线条件写进立项。','A zero-to-one launch needs product, economics and evidence together; define launch gates at greenlight.')),
+# Wuxia Q Zhuan: early greenlight planning only; excluded from outcome cases.
 ('gameloft','GAMELOFT · GLOBAL LIVEOPS','2013–2014',
  ('全球 MMO / MOBA，与中国区 Minion Rush','Global MMO / MOBA & Minion Rush China'),
  ('全球经营内核，配合不同地区的运营节奏。','A shared operating core, adapted to regional execution.'),
@@ -100,7 +93,7 @@ def career_cases(loc=None,compact=False):
         rows=''.join('<div><dt>'+text(label,loc)+'</dt><dd>'+text(val,loc)+'</dd></div>' for label,val in [(('我的职责','My role'),role),(('经营问题','Operating problem'),problem),(('关键动作','Critical actions'),action),(('结果与证据','Result & evidence'),result),(('沉淀与迁移','Reusable system'),reuse)])
         cards+=f'<article class="proof-case" id="case-{id}"><p class="proof-tag">{e(tag)}</p><h3>{text(title,loc)}</h3><p class="proof-lead">{text(lead,loc)}</p><details><summary>{t("展开案例 · 职责 / 动作 / 结果","Read case · role / action / result")}</summary><dl>{rows}</dl></details></article>'
     body=('<p class="proof-next"><a href="#ai-practice">'+t('AI实践复盘','AI practice')+'</a> · <a href="#joyce-method">Joyce Method</a></p>' if loc is None else '')+'<div class="proof-grid">'+cards+'</div>'
-    if compact:body+='<p class="proof-next"><a href="about.html#case-library">'+t('查看全部8组案例与经营方法 →','Explore all 8 operating cases →')+'</a></p>'
+    if compact:body+='<p class="proof-next"><a href="about.html#case-library">'+t('查看职业实践与经营方法 →','Explore career practice and operating methods →')+'</a></p>'
     body+='<p class="proof-note">'+t('案例依据Joyce本人职业记录与已整理项目资料。历史成果按项目分别计量；客户案例已脱敏，过往雇主不代表现有合作或背书。','Based on Joyce’s first-party career and project records. Historical results are scoped by project; client cases are anonymized, and former employers do not imply current endorsement.')+'</p>'
     return section('career-library','SELECTED OPERATING CASES',('救产品、造旗舰，把经验变成体系。','Turn products into flagships. Turn experience into systems.'),('从全球旗舰产品，到研发公司、发行体系与AI验证：看清每次经营判断如何落地。','From global titles to company-building, publishing systems and AI validation: how operating decisions became action.'),body,loc)
 
@@ -188,5 +181,63 @@ def apply_corporate(site):
 
 from kpi_content import result_cases, ai_results, logos, CSS as KPI_CSS
 CSS+=KPI_CSS
+
+# Owner-confirmed 5 December 2026. Keep these cases anonymous and separately scoped.
+SELECTED_CASES = [
+    ('sims', ('Sims · 全球产品组合', 'Sims · Global portfolio'),
+     ('稳定月收入 US$20–40M', 'Stable monthly revenue US$20–40M'),
+     ('匿名 Sims／模拟经营产品组合，全球业务月度口径。', 'An anonymized Sims / simulation portfolio, measured monthly across global markets.'),
+     ('统筹产品、收入与经济模型、商业化及长线经营；建立跨产品的组织分工、里程碑和经营体系。', 'Led product, revenue and economy models, monetization and long-term operations; established responsibilities, milestones and operating systems across products.')),
+    ('arcade', ('Arcade · 全球产品经营', 'Arcade · Global product operations'),
+     ('月收入 US$3–5M', 'Monthly revenue US$3–5M'),
+     ('匿名 Arcade 游戏，单项目月度收入。', 'An anonymized Arcade game, with monthly revenue reported at the individual-project level.'),
+     ('把玩法、DAU／收入模型、商业化和运营平台连接起来，搭建支持放量与持续经营的组织、版本里程碑和运营规范。', 'Connected gameplay, DAU/revenue models, monetization and the operating platform; built the organization, release milestones and practices for scale and sustained operations.')),
+    ('web3', ('Web3 · 整体经营重整', 'Web3 · Business turnaround'),
+     ('1个月达到月收入 USDT20M', 'Monthly revenue of USDT20M within one month'),
+     ('匿名 Web3 游戏／平台项目，经营重整阶段。', 'An anonymized Web3 game/platform project during an operating turnaround.'),
+     ('整体重构产品与收入模型、技术交付和组织结构；明确决策权、负责人及里程碑，重建商业化与经营系统。', 'Rebuilt the product and revenue model, technical delivery and organization; clarified decision rights, owners and milestones, and restored the commercial operating system.')),
+]
+
+def selected_cases(loc=None):
+    cards=[]
+    for key,title,outcome,scope,contribution in SELECTED_CASES:
+        rows=''.join('<div><dt>'+text(label,loc)+'</dt><dd>'+text(value,loc)+'</dd></div>'
+                     for label,value in [(('经营范围','Scope'),scope),(('经营贡献','Operating contribution'),contribution)])
+        cards.append('<article class="proof-case" id="selected-case-'+key+'"><p class="proof-tag">'+text(title,loc)+'</p><p class="proof-tag">'+text(('经营结果','Outcome'),loc)+'</p><h3>'+text(outcome,loc)+'</h3><dl>'+rows+'</dl></article>')
+    body='<span id="case-library" style="display:block;scroll-margin-top:100px"></span><div class="proof-three">'+''.join(cards)+'</div>'
+    body+='<p class="proof-note">'+text(('选自Joyce历史经营项目，案例已匿名处理；收入按各项目原币种与月度范围分别列示。','Selected historical operating projects led by Joyce. Cases are anonymized; revenue is reported separately in each project’s original currency and monthly scope.'),loc)+'</p>'
+    body+='<p class="proof-next"><a href="https://www.linkedin.com/in/minyajing/">LinkedIn ↗</a> · <a href="#joyce-method">Joyce Method</a> · <a href="https://ebooks.cmpbook.com/detail?id=26372">'+text(('出版著作 ↗','Published book ↗'),loc)+'</a></p>'
+    return section('selected-cases','SELECTED OPERATING CASES',('全球头部产品的商业规模，来自完整的经营体系。','Commercial scale, built on complete operating systems.'),('15年以上跨品类经营：把产品、商业化、技术交付与组织架构连接起来。以下是三个代表项目。','15+ years across categories, connecting product, commercialization, technical delivery and organizational design. Three representative projects follow.'),body,loc)
+
+def refresh_biz_cases(root):
+    """Update the approved live HTML in place; preserve every unrelated section."""
+    import json
+    root=Path(root)
+    for rel in ['index.html','joyce/index.html']:
+        p=root/rel
+        h=p.read_text()
+        match=re.search(r'<section\b[^>]*\bid="(?:case-library|selected-cases)"[\s\S]*?</section>',h)
+        if not match:
+            raise ValueError('Missing selected case section in '+rel)
+        # Retain the existing recognition block and its already-published links.
+        recognition=re.search(r'<article\b[^>]*\bid="wicx-evidence-2026"[\s\S]*?</article>',match[0])
+        replacement=selected_cases()
+        if recognition:
+            replacement=replacement.replace('</div></section>',recognition[0]+'</div></section>')
+        h=h[:match.start()]+replacement+h[match.end():]
+        h=re.sub(r'<article\b[^>]*\bid="case-huogu-wuxia"[\s\S]*?</article>','',h)
+        h=h.replace('href="#case-library"','href="#selected-cases"')
+        h=h.replace('<strong>+700 bps</strong>','<strong>US$20–40M</strong>')
+        h=h.replace('Chinese CityVille D1 retention on that scoped project','Sims portfolio · stable monthly global revenue')
+        h=h.replace('Chinese CityVille 该项目 D1 留存提升','Sims产品组合 · 全球稳定月收入')
+        data=re.search(r'(<script id="site-data" type="application/json">)([\s\S]*?)(</script>)',h)
+        if not data:
+            raise ValueError('Missing language data in '+rel)
+        payload=json.loads(data[2])
+        payload['translations']['exec.proof4']=['Sims portfolio · stable monthly global revenue','Sims产品组合 · 全球稳定月收入']
+        h=h[:data.start()]+data[1]+json.dumps(payload,ensure_ascii=False)+data[3]+h[data.end():]
+        p.write_text(h)
+
 def cases(loc=None,compact=False):
-    return result_cases(loc,compact,section)+career_cases(loc,compact)+logos(loc,section)
+    return selected_cases(loc)+career_cases(loc,compact)+logos(loc,section)
+
