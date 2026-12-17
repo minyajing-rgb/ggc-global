@@ -296,3 +296,10 @@ Missing P0 authority assets identified by the audit: real high-resolution stage 
 - Global Startup Awards Edition 12 lists free participation and a China/Hong Kong/Macao regional route. AI-first or early-stage newcomer eligibility, exact deadline, rights and materials require review; no submission. Official: https://www.globalstartupawards.com/competition . Hong Kong SD I&T Awards 2027 now lists an application deadline of 26 February 2027; free exhibition entry is not proof of free award entry. Official: https://wisdp.org/wp/hksdit2027/ .
 - CEDEC 2027 session call officially lists 14 December 2026 opening through 1 February 2027 10:00 JST. In-person roundtable has no livestream or time-shift distribution, but discussion-result sharing, language and identity/materials requirements remain. No new speaker submission or selection. Official: https://cedec.cesa.or.jp/2027/call_for_speakers/ .
 - Existing submitted proposals and stops remain unchanged. No new external send, formal submission, payment, appointment, coverage or award in this review; internal preparation is not an external result.
+
+
+## 2026-12-17 — Verified incremental PR status
+- A sector awards organiser clarified that nomination, independent assessment and finalist/winner recognition are free; eligibility remains conditional on specific recent, evidence-supported sector impact. No nomination filed or award granted.
+- An academic editor supplied its current manuscript template, extended revision deadline to 21 December, and clarified nonexclusive case/method reuse and a non-waived base publishing fee. A revised template-format manuscript is ready for author review; not submitted or accepted.
+- A browser-game directory confirmed acceptance of an owned puzzle title, listing pending public verification; no new awards claimed.
+- Historical media reconciliation: 500 additional candidate records, 8,500 cumulative historical rows; not verified contacts or sends. Five existing tailored editorial pitches remain unapproved. No new outbound messages, submissions, payments or confirmed speaking slots this round.
