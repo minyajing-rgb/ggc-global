@@ -303,3 +303,10 @@ Missing P0 authority assets identified by the audit: real high-resolution stage 
 - An academic editor supplied its current manuscript template, extended revision deadline to 21 December, and clarified nonexclusive case/method reuse and a non-waived base publishing fee. A revised template-format manuscript is ready for author review; not submitted or accepted.
 - A browser-game directory confirmed acceptance of an owned puzzle title, listing pending public verification; no new awards claimed.
 - Historical media reconciliation: 500 additional candidate records, 8,500 cumulative historical rows; not verified contacts or sends. Five existing tailored editorial pitches remain unapproved. No new outbound messages, submissions, payments or confirmed speaking slots this round.
+
+
+## 2026-12-18 — PIA verified increment
+- LTE 2027 paper deadline officially extended to December 31, 2026 23:59 HKT (https://ltexpo.org/en/call-for-papers). Submission/rights approval remains pending.
+- Another historical media batch processed, not new verified contacts or external outreach. One original DACH editorial draft refined, pending individual approval; no new external send or submission.
+- Publisher reported an original browser puzzle listing live; independent public page verification remains pending. No traffic or award claim.
+- One free-entry inaugural enterprise AI awards programme and one women-in-data recognition candidate researched; practical evidence, terms and eligibility still need verification. No new awards or speaking confirmations. Existing review/fee/rights gates remain.
